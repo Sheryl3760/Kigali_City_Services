@@ -11,14 +11,10 @@ build/
 .flutter-plugins
 .flutter-plugins-dependencies
 *.iml
-*.lock
 
 # Android
 local.properties
 .gradle/
-gradle-wrapper.jar
-/android/app/profile
-/android/app/release
 
 # iOS
 Pods/
