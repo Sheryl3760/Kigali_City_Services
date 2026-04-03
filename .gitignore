@@ -1,0 +1,39 @@
+# Sensitive files - never push API keys or credentials
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
+.env
+.env.local
+
+# Flutter
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+*.lock
+
+# Android
+local.properties
+.gradle/
+gradle-wrapper.jar
+/android/app/profile
+/android/app/release
+
+# iOS
+Pods/
+.symlinks/
+Flutter/Flutter.framework
+Flutter/Flutter.podspec
+Flutter/Generated.xcconfig
+Flutter/ephemeral/
+ios/Podfile.lock
+
+# Misc
+.DS_Store
+*.swp
+*.swo
+*.swn
+*~
+.vscode/
+.idea/
